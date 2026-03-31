@@ -1,0 +1,26 @@
+InvestorID,InvestorName,InvestorType
+I001,Sequoia Capital,VC
+I002,Accel,VC
+I003,Angel Network,Angel
+I004,SoftBank,Corporate
+I005,Tiger Global,VC
+I006,Matrix Partners,VC
+I007,Indian Angel Network,Angel
+I008,Nexus Venture,VC
+I009,Blume Ventures,VC
+I010,Google Ventures,Corporate
+I011,Amazon Fund,Corporate
+I012,Y Combinator,Accelerator
+I013,Flipkart Ventures,Corporate
+I014,InfoEdge Ventures,Corporate
+I015,Unitus Ventures,VC
+I016,Chiratae Ventures,VC
+I017,Omidyar Network,VC
+I018,Endiya Partners,VC
+I019,Elevation Capital,VC
+I020,Kalaari Capital,VC
+I021,AngelList India,Angel
+I022,Global Founders,VC
+I023,SoftBank Vision Fund,Corporate
+I024,Microsoft Ventures,Corporate
+I025,Facebook Investments,Corporate
